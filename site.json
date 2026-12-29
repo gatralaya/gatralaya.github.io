@@ -1,0 +1,64 @@
+{
+  "baseUrl": "https://gatralaya.github.io",
+  "ogImage": "/og-image.png",
+  "siteName": "Gatralaya",
+  "languages": ["id", "en"],
+  "locales": { "id": "id_ID", "en": "en_US" },
+  "dateMarker": "📅",
+  "headingMarker": "# ",
+  "icons": {
+    "back": "←",
+    "sun": "☀",
+    "moon": "☾",
+    "external": "↗",
+    "whatsapp": "WA"
+  },
+  "identity": {
+    "handle": "gatralaya",
+    "avatar": "",
+    "url": "https://gatralaya.com",
+    "repo": "https://github.com/gatralaya/gatralaya.github.io",
+    "whatsapp": "6281234567890",
+    "address": "Indonesia"
+  },
+  "id": {
+    "title": "Gatralaya",
+    "seoTitle": "Gatralaya - Landing Page",
+    "subtitle": "Satu rumah untuk siapa Anda, siapa yang Anda hubungi, dan apa yang Anda lakukan.",
+    "description": "Landing page statis, cepat, dan mudah disesuaikan.",
+    "keywords": "landing page, statis, gatralaya",
+    "back": "Beranda",
+    "themeToggle": "Ganti tema",
+    "sections": { "features": "Fitur", "cta": "Mulai" },
+    "features": [
+      { "title": "Cepat", "description": "Tanpa framework, murni HTML dan Tailwind." },
+      { "title": "Konfigurasi", "description": "Semua teks ada di site.json." },
+      { "title": "Tema", "description": "Mode terang dan gelap." }
+    ],
+    "cta": { "title": "Mulai sekarang", "description": "Sesuaikan konfigurasi dan deploy.", "button": "Hubungi", "url": "https://wa.me/6281234567890" },
+    "footer": "© 2026 Gatralaya",
+    "footerColumns": [],
+    "backToTop": "Kembali ke atas",
+    "errors": { "general": "Terjadi kesalahan." }
+  },
+  "en": {
+    "title": "Gatralaya",
+    "seoTitle": "Gatralaya - Landing Page",
+    "subtitle": "One home for who you are, who you connect with, and what you do.",
+    "description": "A fast, customizable static landing page.",
+    "keywords": "landing page, static, gatralaya",
+    "back": "Home",
+    "themeToggle": "Toggle theme",
+    "sections": { "features": "Features", "cta": "Get started" },
+    "features": [
+      { "title": "Fast", "description": "No framework, plain HTML and Tailwind." },
+      { "title": "Config-driven", "description": "All copy lives in site.json." },
+      { "title": "Themed", "description": "Light and dark modes." }
+    ],
+    "cta": { "title": "Get started", "description": "Customize the config and deploy.", "button": "Contact", "url": "https://wa.me/6281234567890" },
+    "footer": "© 2026 Gatralaya",
+    "footerColumns": [],
+    "backToTop": "Back to top",
+    "errors": { "general": "Something went wrong." }
+  }
+}

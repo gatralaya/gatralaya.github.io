@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+/index.html
+/dist/output.css
+/og-image.png
+/sitemap.xml
+/robots.txt
+.DS_Store
+" instructions">
+gitignore
