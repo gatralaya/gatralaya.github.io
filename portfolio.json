@@ -1,0 +1,68 @@
+[
+  {
+    "title": "gatralaya/ai",
+    "description": "Kumpulan 19 skill standar dan 7 agent untuk membangun perangkat lunak yang konsisten, aman, aksesibel, dan dapat diverifikasi.",
+    "url": "https://github.com/gatralaya/ai",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/ai"
+  },
+  {
+    "title": "template-employee-attendance",
+    "description": "Template repository for the employee-attendance use case.",
+    "url": "https://github.com/gatralaya/template-employee-attendance",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-employee-attendance"
+  },
+  {
+    "title": "template-small-shop-pos",
+    "description": "Template repository for the small-shop-pos use case.",
+    "url": "https://github.com/gatralaya/template-small-shop-pos",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-small-shop-pos"
+  },
+  {
+    "title": "template-inventory-tracking",
+    "description": "Template repository for the inventory-tracking use case.",
+    "url": "https://github.com/gatralaya/template-inventory-tracking",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-inventory-tracking"
+  },
+  {
+    "title": "template-daily-finances",
+    "description": "Template repository for the daily-finances use case.",
+    "url": "https://github.com/gatralaya/template-daily-finances",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-daily-finances"
+  },
+  {
+    "title": "template-whatsapp-bot",
+    "description": "Template repository for the whatsapp-bot use case.",
+    "url": "https://github.com/gatralaya/template-whatsapp-bot",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-whatsapp-bot"
+  },
+  {
+    "title": "template-crm",
+    "description": "Template repository for the crm use case.",
+    "url": "https://github.com/gatralaya/template-crm",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-crm"
+  },
+  {
+    "title": "template-user-management",
+    "description": "Template repository for the user-management use case.",
+    "url": "https://github.com/gatralaya/template-user-management",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-user-management"
+  },
+  {
+    "title": "template-posts-management",
+    "description": "Template repository for the posts-management use case.",
+    "url": "https://github.com/gatralaya/template-posts-management",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-posts-management"
+  },
+  {
+    "title": "template-tasks-management",
+    "description": "Template repository for the tasks-management use case.",
+    "url": "https://github.com/gatralaya/template-tasks-management",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/template-tasks-management"
+  },
+  {
+    "title": "gatralaya.github.io",
+    "description": "Template for config-driven static landing pages.",
+    "url": "https://github.com/gatralaya/gatralaya.github.io",
+    "thumbnail": "https://opengraph.githubassets.com/1/gatralaya/gatralaya.github.io"
+  }
+]

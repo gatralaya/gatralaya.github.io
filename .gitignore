@@ -2,9 +2,13 @@ node_modules/
 __pycache__/
 /index.html
 /dist/output.css
+/posts/*/*.html
+/courses/*/*.html
+/usecases/*/*.html
+/about.html
+/courses.html
+/feeds.html
+/usecases.html
 /og-image.png
 /sitemap.xml
 /robots.txt
-.DS_Store
-" instructions">
-gitignore
