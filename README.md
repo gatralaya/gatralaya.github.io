@@ -1,6 +1,6 @@
-# ynwd.github.io
+# gatralaya.github.io
 
-[https://ynwd.github.io/](https://ynwd.github.io/)
+[https://gatralaya.github.io/](https://gatralaya.github.io/)
 
 Situs statis dua bahasa (ID/EN) tanpa framework: HTML + Tailwind v4 + `marked`, sepenuhnya berbasis konfigurasi.
 
@@ -53,4 +53,4 @@ Membuat `og-image.png` (1080×1080) dari `site.json` (butuh `Pillow` dan `cairos
 - `og-image.png` — kartu pratinjau 1080×1080 untuk Open Graph/Twitter, dihasilkan dari `site.json` oleh `python3 scripts/og-image.py`.
 - `scripts/seo.py`, `scripts/build-meta.py`, `scripts/build-posts.py` — helper dan generator SEO/HTML statis (dijalankan otomatis oleh `npm run build`).
 
-Aturan layout, konvensi tanpa hardcoded konten, dan alur kerja agent ada di `AGENTS.md` serta skill `.opencode/skills/ynwd-site-content/SKILL.md`.
+Aturan layout, konvensi tanpa hardcoded konten, dan alur kerja agent ada di `AGENTS.md` serta skill `.opencode/skills/gatralaya-site-content/SKILL.md`.

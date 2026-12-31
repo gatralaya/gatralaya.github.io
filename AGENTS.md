@@ -1,16 +1,16 @@
 # AGENTS.md
 
-Static, config-driven personal site (`ynwd.github.io`) in Indonesian and English. No frontend framework: plain HTML + Tailwind v4 CLI + `marked` from CDN, deployed as-is to GitHub Pages.
+Static, config-driven personal site (`gatralaya.github.io`) in Indonesian and English. No frontend framework: plain HTML + Tailwind v4 CLI + `marked` from CDN, deployed as-is to GitHub Pages.
 
 ## Golden rule: no hardcoded content
 
 All user-facing text, identity, language codes, and content lists live in JSON/markdown. **Never** put display copy, fallback copy objects, handles, avatar URLs, post slugs, emoji markers, or literal `'id'`/`'en'` branches in HTML or JavaScript.
 
-File ownership, config schema, and generator scripts are documented in the skill `ynwd-site-content`.
+File ownership, config schema, and generator scripts are documented in the skill `gatralaya-site-content`.
 
 ## Layout system
 
-Shared visual language: light/dark theme, minimalist, compact, monochrome zinc. One shared shell on home, post, and course pages. Copy the exact class patterns from the skill `ynwd-site-content`. Palette: zinc only (plus the decorative backdrop and red-400 errors). No thick borders, filled card backgrounds, or extra shadows.
+Shared visual language: light/dark theme, minimalist, compact, monochrome zinc. One shared shell on home, post, and course pages. Copy the exact class patterns from the skill `gatralaya-site-content`. Palette: zinc only (plus the decorative backdrop and red-400 errors). No thick borders, filled card backgrounds, or extra shadows.
 
 ## Editing rules
 
@@ -30,8 +30,8 @@ Shared visual language: light/dark theme, minimalist, compact, monochrome zinc. 
 
 ## Verify before finishing
 
-Run `npm run build`, then follow the checklist in the skill `ynwd-site-content`.
+Run `npm run build`, then follow the checklist in the skill `gatralaya-site-content`.
 
 ## Deployment
 
-See the skill `ynwd-site-content` for build and deploy details. Push to `main` triggers GitHub Pages deploy.
+See the skill `gatralaya-site-content` for build and deploy details. Push to `main` triggers GitHub Pages deploy.

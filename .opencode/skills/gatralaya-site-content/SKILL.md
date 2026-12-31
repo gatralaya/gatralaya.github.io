@@ -1,11 +1,11 @@
 ---
-name: ynwd-site-content
+name: gatralaya-site-content
 description: Add or update bilingual (ID/EN) copy, identity, posts, portfolio items, courses, or layout/UI in this config-driven static site while reusing the existing layout and hardcoding no strings
 ---
 
-# ynwd-site-content
+# gatralaya-site-content
 
-Use this skill when editing text, identity, SEO metadata, blog posts, portfolio entries, courses, or layout/UI in `ynwd.github.io`.
+Use this skill when editing text, identity, SEO metadata, blog posts, portfolio entries, courses, or layout/UI in `gatralaya.github.io`.
 
 ## File ownership
 

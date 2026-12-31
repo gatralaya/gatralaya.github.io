@@ -1,5 +1,5 @@
 {
-  "name": "ynwd-github-io",
+  "name": "gatralaya-github-io",
   "private": true,
   "scripts": {
     "generate": "python3 scripts/build-posts.py && python3 scripts/build-courses.py && python3 scripts/build-usecases.py && python3 scripts/og-image.py && python3 scripts/build-sitemap.py",
